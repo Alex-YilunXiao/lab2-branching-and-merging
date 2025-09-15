@@ -13,6 +13,7 @@
 3. ...
 
 ## Additional Directions by Bob:
-4. Add a tablespoon of instant coffee to the dry ingredients for a hint of mocha flavour.
-5. Mix in a handful of chocolate chunks for extra indulgence.
-6. Line the bottom of the baking pan with parchment paper for easy cake removal.
+1. Add a tablespoon of instant coffee to the dry ingredients for a hint of mocha flavour.
+2. Mix in a handful of chocolate chunks for extra indulgence.
+3. Line the bottom of the baking pan with parchment paper for easy cake removal.
+4. Don't worry, be happy. 
